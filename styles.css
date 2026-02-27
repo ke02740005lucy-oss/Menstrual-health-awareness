@@ -1,0 +1,479 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fff0f6;
+    color: #333;
+    transition: background 0.4s, color 0.4s;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(to right, #d63384, #c2185b);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.presented {
+    font-size: 14px;
+}
+
+/* NAVIGATION */
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    background-color: #880e4f;
+}
+
+nav a {
+    color: white;
+    padding: 14px 18px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background-color: #ad1457;
+    border-radius: 5px;
+}
+
+/* HERO SECTION */
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero h2 {
+    font-size: 32px;
+    color: #c2185b;
+}
+
+.hero button {
+    background-color: #d63384;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.hero button:hover {
+    background-color: #ad1457;
+}
+
+/* INFO CARDS */
+.info {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    width: 250px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* CTA */
+.cta {
+    background-color: #f8bbd0;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.cta button {
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
+    background-color: #880e4f;
+    color: white;
+    cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #880e4f;
+    color: white;
+}
+
+/* DARK MODE */
+.dark-mode {
+    background-color: #121212;
+    color: white;
+}
+
+.dark-mode header {
+    background: #222;
+}
+
+.dark-mode nav {
+    background: #333;
+}
+
+.dark-mode .card {
+    background: #1e1e1e;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+/* PHASE BUTTONS */
+.phase-buttons {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.phase-buttons button {
+    background-color: #d63384;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    margin: 5px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.phase-buttons button:hover {
+    background-color: #ad1457;
+}
+
+.phase-content {
+    max-width: 700px;
+    margin: auto;
+    padding: 20px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+/* Calculator */
+.cta input {
+    padding: 8px;
+    margin: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.cta button {
+    margin-top: 10px;
+}
+/* ===============================
+   ABOUT PAGE IMPROVEMENTS
+================================= */
+
+/* Section spacing */
+.info {
+    padding: 60px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* Section headings */
+.info h2 {
+    text-align: center;
+    font-size: 28px;
+    color: #c2185b;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+/* Decorative underline under headings */
+.info h2::after {
+    content: "";
+    width: 60px;
+    height: 3px;
+    background-color: #d63384;
+    display: block;
+    margin: 10px auto 0;
+    border-radius: 5px;
+}
+
+/* Paragraph styling */
+.info p {
+    text-align: center;
+    line-height: 1.8;
+    font-size: 17px;
+    color: #444;
+    max-width: 800px;
+    margin: auto;
+}
+
+/* Improved Cards */
+.cards {
+    margin-top: 40px;
+}
+
+.card {
+    background: linear-gradient(145deg, #ffffff, #ffe4ec);
+    padding: 25px;
+    width: 280px;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Card hover animation */
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+/* Card titles */
+.card h3 {
+    color: #ad1457;
+    margin-bottom: 10px;
+}
+
+/* About Author Section */
+.cta {
+    margin-top: 60px;
+    border-radius: 20px;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.cta h2 {
+    font-size: 26px;
+}
+
+.cta p {
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+/* Smooth fade-in animation */
+.info, .cta {
+    animation: fadeIn 1s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+/* GENERAL */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to right, #ffe6f0, #ffffff);
+}
+
+/* HEADER */
+header {
+    background-color: #d63384;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.presented {
+    font-size: 14px;
+    font-style: italic;
+}
+
+/* NAVIGATION */
+nav {
+    background-color: #b02a6b;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* CONTAINER */
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+/* CARDS */
+.problem-card {
+    background: white;
+    margin-bottom: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.problem-card:hover {
+    transform: scale(1.03);
+}
+
+.problem-card h2 {
+    margin: 0;
+    color: #d63384;
+}
+
+/* DETAILS */
+.details {
+    display: none;
+    margin-top: 10px;
+    color: #444;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    background-color: #d63384;
+    color: white;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    .problem-card {
+        padding: 15px;
+    }
+} 
+/* NAVIGATION BAR */
+nav {
+    background-color: #b02a6b;
+    padding: 10px 0;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li {
+    margin: 5px 15px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    background-color: white;
+    color: #b02a6b;
+}
+/* MYTH PAGE */
+.myth-card {
+    background: white;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    cursor: pointer;
+    transition: 0.3s ease;
+    max-width: 800px;
+}
+
+.myth-card:hover {
+    transform: translateY(-5px);
+}
+
+.myth-card h3 {
+    margin: 0;
+    color: #b02a6b;
+}
+
+.fact {
+    display: none;
+    margin-top: 15px;
+    color: #2e7d32;
+    font-weight: 500;
+}
+/* RESOURCE PAGE */
+.resource-card {
+    background: white;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    cursor: pointer;
+    transition: 0.3s ease;
+    max-width: 800px;
+}
+
+.resource-card:hover {
+    transform: translateY(-5px);
+}
+
+.resource-card h3 {
+    margin: 0;
+    color: oo;
+}
+
+.resource-details {
+    display: none;
+    margin-top: 15px;
+    color: #444;
+}
+/* COMMON PROBLEMS PAGE */
+.problem-card {
+    background: white;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    cursor: pointer;
+    transition: 0.3s ease;
+    max-width: 800px;
+}
+
+.problem-card:hover {
+    transform: translateY(-5px);
+}
+
+.problem-card h3 {
+    margin: 0;
+    color: #fdf0f6;
+}
+
+.details {
+    display: none;
+    margin-top: 15px;
+    color: #444;
+}
+
+/* ACTIVE NAVIGATION LINK */
+.nav-links a.active {
+    background-color: white;
+    color: #b02a6b;
+    border-radius: 5px;
+    padding: 8px 12px;
+}

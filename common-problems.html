@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Common Menstrual Problems</title>
+
+    <!-- INLINE CSS -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #fff0f5;
+        }
+
+        header {
+            background-color: #c2185b;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+       /* NAVIGATION */
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    background-color: #d01d7d;
+}
+
+nav a {
+    color: white;
+    padding: 14px 18px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background-color: #e1156e;
+    border-radius: 5px;
+}
+
+
+        section {
+            background-color: white;
+            margin: 20px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 8px rgba(0,0,0,0.1);
+        }
+
+        button {
+            background-color: #c2185b;
+            color: white;
+            padding: 8px 12px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #880e4f;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: #f8bbd0;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Menstrual Health Awareness</h1>
+    <p>Presented by Lucy</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="cycle.html">Cycle</a>
+    <a href="common-problems.html">Common Problems</a>
+    <a href="healthy.html">Healthy Tips</a>
+    <a href="myths.html">Myths & Facts</a>
+    <a href="resources.html">Resources</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<section>
+    <h2>1. Menstrual Cramps</h2>
+    <button onclick="toggleInfo('cramps', this)">Learn More</button>
+    <p id="cramps" style="display:none;">
+        Menstrual cramps are pain felt in the lower abdomen during periods.
+        They can be reduced by exercise, rest, and using a warm compress.
+    </p>
+</section>
+
+<section>
+    <h2>2. Heavy Bleeding</h2>
+    <button onclick="toggleInfo('bleeding', this)">Learn More</button>
+    <p id="bleeding" style="display:none;">
+        Heavy bleeding lasts more than seven days or requires frequent pad changes.
+        Seek medical advice if severe.
+    </p>
+</section>
+
+<section>
+    <h2>3. Irregular Periods</h2>
+    <button onclick="toggleInfo('irregular', this)">Learn More</button>
+    <p id="irregular" style="display:none;">
+        Irregular periods do not follow a regular monthly cycle.
+        Stress and hormonal imbalance may cause this condition.
+    </p>
+</section>
+
+<footer>
+    © 2026 Menstrual Health Awareness | Presented by Lucy
+</footer>
+
+<!-- INLINE JAVASCRIPT -->
+<script>
+    function toggleInfo(id, button) {
+        var element = document.getElementById(id);
+
+        if (element.style.display === "none") {
+            element.style.display = "block";
+            button.innerHTML = "Hide";
+        } else {
+            element.style.display = "none";
+            button.innerHTML = "Learn More";
+        }
+    }
+</script>
+
+</body>
+</html>
